@@ -1,0 +1,4 @@
+# Copy to database.properties in the project root. Never commit the real file.
+db.url=jdbc:mysql://127.0.0.1:3306/squad_sync
+db.username=YOUR_MYSQL_USERNAME
+db.password=YOUR_MYSQL_PASSWORD

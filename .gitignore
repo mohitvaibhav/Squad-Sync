@@ -1,0 +1,10 @@
+/database.properties
+**/database.properties
+/target/
+/.m2/
+*.zip
+.DS_Store
+*.class
+*.log
+.idea/
+.vscode/

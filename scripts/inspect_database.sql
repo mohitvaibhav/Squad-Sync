@@ -1,0 +1,28 @@
+-- Read-only inspection. This file never creates, replaces or drops schema objects.
+USE squad_sync;
+SHOW TABLES;
+DESCRIBE Users;
+DESCRIBE Skills;
+DESCRIBE Events;
+DESCRIBE Teams;
+DESCRIBE EventRegistrations;
+DESCRIBE UserSkills;
+DESCRIBE Applications;
+DESCRIBE TeamMemberships;
+DESCRIBE Invitations;
+DESCRIBE RecruitmentPosts;
+SHOW CREATE TABLE Users;
+SHOW CREATE TABLE Skills;
+SHOW CREATE TABLE Events;
+SHOW CREATE TABLE Teams;
+SHOW CREATE TABLE EventRegistrations;
+SHOW CREATE TABLE UserSkills;
+SHOW CREATE TABLE Applications;
+SHOW CREATE TABLE TeamMemberships;
+SHOW CREATE TABLE Invitations;
+SHOW CREATE TABLE RecruitmentPosts;
+SHOW CREATE PROCEDURE AcceptTeamApplication;
+SHOW CREATE FUNCTION GetAvailableSlots;
+SHOW CREATE TRIGGER CheckTeamMembership;
+SELECT event_id,event_name,status,registration_deadline FROM Events ORDER BY event_id;
+SELECT team_id,team_name,leader_id,GetAvailableSlots(team_id) AS available_slots FROM Teams ORDER BY team_id;
